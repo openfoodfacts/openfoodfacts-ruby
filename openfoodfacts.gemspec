@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'minitest', '~> 5.25'
   spec.add_development_dependency 'rake', '~> 13.0'
   spec.add_development_dependency 'vcr', '~> 6.0'
-  spec.add_development_dependency 'webmock', '~> 3.11'
+  spec.add_development_dependency 'webmock', '~> 4.4'
 
   spec.metadata = {
     'rubygems_mfa_required' => 'true'
