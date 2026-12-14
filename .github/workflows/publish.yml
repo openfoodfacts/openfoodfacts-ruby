@@ -18,11 +18,11 @@ jobs:
         with: # Load existing tags to avoid duplicate tag error
           fetch-depth: 0
           fetch-tags: true
-      - uses: ruby/setup-ruby@v1.338.0
+      - uses: ruby/setup-ruby@v1.345.0
         with:
           ruby-version: ${{ vars.RUBY_VERSION }}
           bundler-cache: true
       - name: Build gem
         run: gem build *.gemspec
       - name: Publish gem
-        uses: rubygems/release-gem@v1.4.2
+        uses: rubygems/release-gem@v1.5.0
