@@ -3,8 +3,10 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/actions-lock.yml':
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/auto-assign-pr.yml':
-        - 'toshimaru/auto-author-assign@v3.1.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/github-projects.yml':
         - 'actions/add-to-project@main'
     '.github/workflows/publish.yml':
@@ -33,6 +35,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
+        owner_id: 44036562
+        repo_id: 205262760
     'amannn/action-semantic-pull-request@v6.1.4':
         ref: 'v6.1.4'
         commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
@@ -65,8 +72,3 @@ dependencies:
         repo_id: 731435765
         uses:
             - 'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
-    'toshimaru/auto-author-assign@v3.1.1':
-        ref: 'v3.1.1'
-        commit: 'sha1-415448809ea5ba0e171b251632720b009df3d8d6'
-        owner_id: 803398
-        repo_id: 255515795
